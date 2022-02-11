@@ -41,6 +41,9 @@ GET OUT...no seriously is an escape room type of puzzle game. Players try and ge
 - Interesting art
 - Think outside the box moments
 
+![](https://github.com/beo8538/GET-OUT...no-seriously/blob/main/Alex%20Long.png)
+Alex Long Concept Art
+
 ***
 
 ## 3. Platform Requirements
