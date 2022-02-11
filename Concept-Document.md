@@ -1,11 +1,5 @@
 # Table of Contents
 1. [Game Overview](#Game-Overview)
-- Title
-- Platform
-- Genre
-- Rating
-- Target Market
-
     1. High Concept
         1. Game Vision
         2. X-Statement
@@ -33,12 +27,11 @@
 ### High Concept
 
 #### Game Vision
-Hoping to accomplish in making a puzzle game that… While there are other Escape Room games out there, I hope to make GET OUT…no seriously, different.
+GET OUT...no seriously is an escape room type of puzzle game. Players try and get Alex out to safety and learn that there is more to the facility than meets the eye. Players must solve riddles, find clues, and search for the truth that lurks underneath the surface.
 
 #### X-Statement
-> Escape each room as you discover new and terrifying information about > the place that keeps you captive in this thrilling puzzle game!
->
-> The clock is ticking down, will you make it out on time?
+> Escape each room as you discover new and terrifying information about > the place that keeps you captive in this thrilling puzzle game! The 
+> clock is ticking down, will you make it out on time?
 
 ***
 
@@ -64,5 +57,10 @@ The Player’s main objective is getting out of Sanguine Union, the building tha
 ### Story Setting
 The setting takes place in Sanguine Union, a long abandoned research facility. The game will explore 4 different rooms, each with their own different set of clues and ways of solving them.
 
+![Living Quarters of Sanguine Union](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.redd.it%2Foc4sqq6rboa31.jpg&f=1&nofb=1)
+*Image example of the Living Quarters*
+
+*Image example of a room in Sanguine Union Research Facility*
+
 ### Player's Role
-The player takes the role of Alex Long. Alex needs to find all the clues that 
+The player takes the role of Alex Long. Alex needs to find all the clues that would help them escape the facility before it's too late.
