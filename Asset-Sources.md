@@ -22,6 +22,10 @@ Books: Blender Archimesh Add-on
 
 Table: Blender, made by me
 
+Computer: [cgtrader](https://www.cgtrader.com/items/2866415/download-page)
+
+keys: [turbo squid](https://www.turbosquid.com/3d-models/free-3ds-model-keys/778308)
+
 **TEXTURES**
 
 Ceiling: [Here](https://www.ceilingstore.co.uk/most-popular-suspended-nd-fissured-surf-ceiling-tiles-595mm-x-595mm-full-box-629-p.asp). Modified by me.
