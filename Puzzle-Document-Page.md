@@ -3,3 +3,8 @@ This document will describe how to solve each of the puzzles that are included i
 
 ## Room 1 Puzzle Instructions
  
+For Room 1, the player needs to find the key to open the door to head to the next room. To do this the player must first find the key to open the cabinet, which is located on one of the shelves to the right of the door. That key would then be used to open one of the cabinets drawers, giving the player a paper list. This list has numbers on it that are then used on a box with a number system on it, but with colors. Whichever color is shown, the corresponding number is associated with it. The numbers go in the order that the colors are shown. Solve the box and then get the key to the main door. Player then escapes to the next room.
+
+## Room 2 Puzzle Instructions
+
+For Room 2, the player must first grab the floppy disk that is located on one of the shelves. They must then insert the floppy disk in the computer in order to turn it on and run a program that appears to have a bunch of squares on it. These squares are actually a "game" of sorts, one that the player must find the correct route. If the player messes up, they must restart. The way to find the route is actually shown throughout the room, in the form of posters. Each poster has part of the route on it, put them together and the player has the full route. All that is needed to to input that in and the player is then shown a screen that has the numbers 3951. This number combination is then used on the safe that is located in the room. Once the safe is opened, the player gets the keycard that is inside it. The player uses the keycard to escape the room.
